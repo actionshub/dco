@@ -15,8 +15,8 @@
     "email-validator": "^2.0.4"
   },
     "devDependencies": {
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "rollup": "^4.64.10"
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "rollup": "^4.71.1"
   }
 }
